@@ -1,0 +1,82 @@
+# ==============================================================================
+# Python & Environment
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+.python-version
+
+# ==============================================================================
+# Deep Learning Artifacts (Weights, Checkpoints, and Data)
+# ==============================================================================
+# Ignore local data and model directories completely
+data/
+models/
+checkpoints/
+output/
+results/
+
+# Common deep learning framework formats
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.h5
+*.onnx
+*.pb
+
+# Modern LLM weight formats (Hugging Face / GGUF)
+*.safetensors
+*.gguf
+*.ggml
+
+# Large Dataset Formats
+*.csv
+*.jsonl
+*.parquet
+*.tfr
+*.pckl
+*.pickle
+*.npy
+*.npz
+
+# ==============================================================================
+# Machine Learning Logging & Tracking
+# ==============================================================================
+# TensorBoard logs
+runs/
+
+# Weights & Biases (W&B) logs
+wandb/
+
+# MLflow logs
+mlruns/
+
+# Lightning AI logs
+lightning_logs/
+
+# Hugging Face cache
+.cache/huggingface/
+.cache/huggingface/hub/
+
+# ==============================================================================
+# Jupyter Notebooks
+# ==============================================================================
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Optional: If you only want to commit code and completely ban notebooks
+# *.ipynb
+
+# ==============================================================================
+# IDEs, OS, and System Files
+# ==============================================================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
