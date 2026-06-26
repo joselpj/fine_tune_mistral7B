@@ -4,9 +4,9 @@ import sys
 import os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from src.data_processing import run_data_processing
-from src.predict import run_prediction
-from src.train import run_training
+#from src.data_processing import run_data_processing
+#from src.predict import run_prediction
+from src.train.trainer import run_training
 
 from src.utils.config_loader import load_config
 from src.utils.logging import get_logger
